@@ -126,6 +126,16 @@ npm run test:system
 
 The `WEB_URL`, `API_URL`, `SYSTEM_USERNAME` and `SYSTEM_PASSWORD` environment variables override the defaults.
 
+## Deployment
+
+The web app is hosted on Firebase Hosting at https://qualitrack-iotech-prod.web.app. The workflow [`deploy-firebase-hosting.yml`](.github/workflows/deploy-firebase-hosting.yml) runs on every `v*` tag and can also be started manually: it builds the app and deploys `dist/qualitrack-web-app/browser` to the live channel of the project in `.firebaserc`. `firebase.json` sends every route to `index.html`.
+
+| Type | Name | Value |
+|------|------|-------|
+| Secret | `FIREBASE_SERVICE_ACCOUNT` | JSON key of a service account with the *Firebase Hosting Admin* role |
+
+To deploy by hand, run `npm run build` and then `firebase deploy --only hosting`.
+
 ## Legacy fixtures
 The `server` folder keeps historical JSON Server fixtures for local use only. The application does not use them; it works against the Spring Boot API.
 
