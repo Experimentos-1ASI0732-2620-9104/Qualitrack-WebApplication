@@ -3,7 +3,7 @@ export const environment = {
 
   // Base API URL
   serverBasePath:
-    'https://iotech-qualitrack-api.wonderfulocean-c1f38f8b.chilecentral.azurecontainerapps.io/api/v1',
+    'https://ca-qualitrack-api.wonderfulpebble-bd761b5e.westus2.azurecontainerapps.io/api/v1',
 
   // IAM
   iamSignInEndpointPath: '/authentication/sign-in',
