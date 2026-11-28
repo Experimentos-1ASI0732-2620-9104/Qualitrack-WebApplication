@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1] - 2026-11-28
+
+### Added
+- Firebase Hosting configuration (`firebase.json`, `.firebaserc`) for the `qualitrack-iotech-prod` project, with every route sent to `index.html`.
+- GitHub Actions workflow `deploy-firebase-hosting.yml`: on every `v*` tag it builds the app and deploys it to the live channel of Firebase Hosting.
+
+### Fixed
+- Production builds point to the API deployed on Azure Container Apps in `westus2`.
+
+### Changed
+- README: the Deployment section describes the Firebase Hosting deployment and its GitHub secret.
+
 ## [1.1.0] - 2026-11-16
 
 ### Added
